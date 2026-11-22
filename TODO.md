@@ -1,0 +1,4 @@
+- [ ] experimentation
+- [ ] full pipeline
+- [ ] sequence lengths
+- [ ] the 4 metrics
